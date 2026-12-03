@@ -2575,24 +2575,12 @@ __metadata:
 
 "@sentry/capacitor@file:.yalc/@sentry/capacitor::locator=ionic-vue3%40workspace%3A.":
   version: 4.4.0+995302bd
-  resolution: "@sentry/capacitor@file:.yalc/@sentry/capacitor#.yalc/@sentry/capacitor::hash=80c64f&locator=ionic-vue3%40workspace%3A."
+  resolution: "@sentry/capacitor@file:.yalc/@sentry/capacitor#.yalc/@sentry/capacitor::hash=cfa400&locator=ionic-vue3%40workspace%3A."
   dependencies:
     "@sentry/browser": "npm:10.76.2"
     "@sentry/core": "npm:10.76.2"
     "@sentry/types": "npm:10.76.2"
-  peerDependencies:
-    "@capacitor/core": ">=6.0.0"
-    "@sentry/angular": 10.76.2
-    "@sentry/react": 10.76.2
-    "@sentry/vue": 10.76.2
-  peerDependenciesMeta:
-    "@sentry/angular":
-      optional: true
-    "@sentry/react":
-      optional: true
-    "@sentry/vue":
-      optional: true
-  checksum: 10c0/dbe0e34efcb41608c79080abb097534840977a2e080451dfbf86c2c289097718f6a1b3ea47ff110b3c3290228cbe922c58344894b5c1b04553035dc251f15f29
+  checksum: 10c0/893a36d842cefd9840032354c774047a436c6be248e577171565cc80768ed180a8b6bee28392239a5665a2dec657b554f177ef5178475c872d7746d3ff5aaa6e
   languageName: node
   linkType: hard
 
@@ -3695,7 +3683,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"acorn@npm:^8.8.2, acorn@npm:^8.9.0":
+"acorn@npm:^8.9.0":
   version: 8.11.3
   resolution: "acorn@npm:8.11.3"
   bin:
@@ -5706,7 +5694,7 @@ __metadata:
     eslint-plugin-vue: "npm:^10.11.1"
     ionicons: "npm:^8.0.0"
     jsdom: "npm:^28.0.0"
-    terser: "npm:^5.4.0"
+    terser: "npm:^5.51.3"
     typescript: "npm:^5.1.6"
     vite: "npm:^7.3.6"
     vitest: "npm:^4.1.12"
@@ -7816,17 +7804,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"terser@npm:^5.4.0":
-  version: 5.27.0
-  resolution: "terser@npm:5.27.0"
+"terser@npm:^5.51.3":
+  version: 5.51.3
+  resolution: "terser@npm:5.51.3"
   dependencies:
     "@jridgewell/source-map": "npm:^0.3.3"
-    acorn: "npm:^8.8.2"
+    acorn: "npm:^8.15.0"
     commander: "npm:^2.20.0"
     source-map-support: "npm:~0.5.20"
   bin:
     terser: bin/terser
-  checksum: 10c0/bed0d39d9a7f2b82c87173e48081c46426a8820ba1dcb864bbfccd2df2b7fb8498a7ea4c8ef045ccce5713b23a6b4c3a784967f1b9f3115adaa7f51712f6e6ae
+  checksum: 10c0/bc945b5134499d78188e24ae26e732241bdb53e5d68cf8d8201a01413d8dd7aa5a69d2fb6fbda4eab35ac1d6a426ecd8ecf9991f3ad82e5107b0644222caacc8
   languageName: node
   linkType: hard
 
