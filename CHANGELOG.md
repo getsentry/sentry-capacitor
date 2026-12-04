@@ -6,6 +6,12 @@
 > [migration guide](https://docs.sentry.io/platforms/javascript/guides/capacitor/migration/) first.
 <!-- prettier-ignore-end -->
 
+## Unreleased
+
+### Features
+
+- Android: Add `enableNdkAppHangTracking` and `ndkAppHangTimeoutIntervalMillis` options to enable NDK app hang tracking ([#1351](https://github.com/getsentry/sentry-capacitor/issues/1351))
+
 ## 4.6.0
 
 ### Features

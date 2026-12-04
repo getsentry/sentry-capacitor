@@ -45,6 +45,7 @@ export function FilterNativeOptions(
     ...(options.strictTraceContinuation !== undefined && { strictTraceContinuation: options.strictTraceContinuation }),
     ...(options.orgId !== undefined && { orgId: options.orgId }),
     ...iOSParameters(options),
+    ...AndroidParameters(options),
     ...LogParameters(options),
     ...SpotlightParameters(),
   };
@@ -58,6 +59,16 @@ function iOSParameters(options: CapacitorOptions): CapacitorOptions {
     }
     : {};
 }
+
+function AndroidParameters(options: CapacitorOptions): CapacitorOptions {
+  return Capacitor.getPlatform() === 'android'
+    ? {
+      enableNdkAppHangTracking: options.enableNdkAppHangTracking,
+      ndkAppHangTimeoutIntervalMillis: options.ndkAppHangTimeoutIntervalMillis,
+    }
+    : {};
+}
+
 // Browser options added so options.enableLogs is exposed.
 function LogParameters(options: CapacitorOptions  & { enableLogs?: boolean }): CapacitorLoggerOptions | undefined {
   // Only Web and Android implements log parameters initialization.

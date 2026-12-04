@@ -74,6 +74,31 @@ export interface BaseCapacitorOptions {
   appHangTimeoutInterval?: number;
 
   /**
+   * Enables heartbeat-based app hang detection in the Android NDK (sentry-native).
+   * An app hang is reported when no heartbeat is received within `ndkAppHangTimeoutIntervalMillis`.
+   * Heartbeats must be emitted by your native code via `sentry_app_hang_heartbeat()`.
+   *
+   * Requires the NDK integration, which is removed when `enableNativeCrashHandling` is `false`.
+   *
+   * Android only
+   *
+   * @default false
+   * @experimental
+   */
+  enableNdkAppHangTracking?: boolean;
+
+  /**
+   * The amount of time, in milliseconds, without a heartbeat before the Android NDK reports an
+   * app hang. Only used when `enableNdkAppHangTracking` is `true`.
+   *
+   * Android only
+   *
+   * @default 5000
+   * @experimental
+   */
+  ndkAppHangTimeoutIntervalMillis?: number;
+
+  /**
    * If set to `true`, the SDK will only continue a trace if the `organization ID` of the incoming trace found in the
    * `baggage` header matches the `organization ID` of the current Sentry client.
    *

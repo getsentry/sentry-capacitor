@@ -144,6 +144,75 @@ describe('nativeOptions', () => {
     expect(nativeOptions).toEqual(expectedOptions);
   });
 
+  test('Should include Android NDK app hang parameters when running on android', () => {
+    mockGetPlatform.mockReturnValue('android');
+    const expectedOptions: CapacitorOptions = {
+      environment: 'abc',
+      // Android parameters
+      enableNdkAppHangTracking: true,
+      ndkAppHangTimeoutIntervalMillis: 7500,
+    };
+    const nativeOptions = FilterNativeOptions(expectedOptions);
+
+    expectPlatformWithReturn('android');
+    expect(JSON.stringify(nativeOptions)).toEqual(JSON.stringify(expectedOptions));
+  });
+
+  test('Should pass enableNdkAppHangTracking false when disabled on android', () => {
+    mockGetPlatform.mockReturnValue('android');
+    const nativeOptions = FilterNativeOptions({
+      enableNdkAppHangTracking: false,
+    });
+
+    expect(nativeOptions.enableNdkAppHangTracking).toBe(false);
+    expect(JSON.parse(JSON.stringify(nativeOptions))).toEqual({ enableNdkAppHangTracking: false });
+  });
+
+  test('Should pass custom ndkAppHangTimeoutIntervalMillis on android', () => {
+    mockGetPlatform.mockReturnValue('android');
+    const nativeOptions = FilterNativeOptions({
+      ndkAppHangTimeoutIntervalMillis: 1000,
+    });
+
+    expect(JSON.parse(JSON.stringify(nativeOptions))).toEqual({ ndkAppHangTimeoutIntervalMillis: 1000 });
+  });
+
+  test('Should not send Android NDK app hang parameters to native when omitted', () => {
+    mockGetPlatform.mockReturnValue('android');
+    const nativeOptions = FilterNativeOptions({
+      environment: 'abc',
+    });
+
+    // Undefined values are dropped by the bridge serialization, so native defaults are kept.
+    const serialized = JSON.parse(JSON.stringify(nativeOptions));
+    expect(serialized).not.toHaveProperty('enableNdkAppHangTracking');
+    expect(serialized).not.toHaveProperty('ndkAppHangTimeoutIntervalMillis');
+    expect(serialized).toEqual({ environment: 'abc' });
+  });
+
+  test('Should not include Android NDK app hang parameters when running on iOS', () => {
+    mockGetPlatform.mockReturnValue('ios');
+    const nativeOptions = FilterNativeOptions({
+      environment: 'abc',
+      enableNdkAppHangTracking: true,
+      ndkAppHangTimeoutIntervalMillis: 7500,
+    });
+
+    expectPlatformWithReturn('ios');
+    const serialized = JSON.parse(JSON.stringify(nativeOptions));
+    expect(serialized).toEqual({ environment: 'abc' });
+  });
+
+  test('Should not include Android NDK app hang parameters on web', () => {
+    mockGetPlatform.mockReturnValue('web');
+    const nativeOptions = FilterNativeOptions({
+      enableNdkAppHangTracking: true,
+      ndkAppHangTimeoutIntervalMillis: 7500,
+    });
+
+    expect(JSON.parse(JSON.stringify(nativeOptions))).toEqual({});
+  });
+
   test('Set logger on Android', () => {
     mockGetPlatform.mockReturnValue('android');
     const filteredOptions: CapacitorOptions & { enableLogs?: boolean } = {
