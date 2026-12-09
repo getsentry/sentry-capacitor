@@ -10,7 +10,7 @@
 
 ### Features
 
-- Android: Add `enableNdkAppHangTracking` and `ndkAppHangTimeoutIntervalMillis` options to enable NDK app hang tracking ([#1351](https://github.com/getsentry/sentry-capacitor/issues/1351))
+- Android: Add `enableNdkAppHangTracking` and `ndkAppHangTimeoutIntervalMillis` options to enable NDK app hang tracking ([#1485](https://github.com/getsentry/sentry-capacitor/pull/1485))
 
 ## 4.6.0
 
