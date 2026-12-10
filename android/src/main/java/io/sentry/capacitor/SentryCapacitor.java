@@ -121,6 +121,18 @@ public class SentryCapacitor extends Plugin {
                     options.setEnableScopeSync(capOptions.getBool("enableNdkScopeSync"));
                 }
 
+                Boolean enableNdkAppHangTracking = capOptions.getBool("enableNdkAppHangTracking");
+                if (enableNdkAppHangTracking != null) {
+                    options.setEnableNdkAppHangTracking(enableNdkAppHangTracking);
+                }
+
+                if (capOptions.has("ndkAppHangTimeoutIntervalMillis")) {
+                    Object ndkAppHangTimeoutValue = capOptions.opt("ndkAppHangTimeoutIntervalMillis");
+                    if (ndkAppHangTimeoutValue instanceof Number) {
+                        options.setNdkAppHangTimeoutIntervalMillis(((Number) ndkAppHangTimeoutValue).longValue());
+                    }
+                }
+
                 if (capOptions.has("attachStacktrace")) {
                     options.setAttachStacktrace(capOptions.getBool("attachStacktrace"));
                 }
