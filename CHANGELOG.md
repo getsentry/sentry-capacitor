@@ -12,6 +12,12 @@
 
 - Android: Add `enableNdkAppHangTracking` and `ndkAppHangTimeoutIntervalMillis` options to enable NDK app hang tracking ([#1485](https://github.com/getsentry/sentry-capacitor/pull/1485))
 
+### Dependencies
+
+- Bump Cocoa SDK from v9.28.0 to v9.37.0 ([#1280](https://github.com/getsentry/sentry-capacitor/pull/1280))
+  - [changelog](https://github.com/getsentry/sentry-cocoa/blob/main/CHANGELOG.md#9370)
+  - [diff](https://github.com/getsentry/sentry-cocoa/compare/9.28.0...9.37.0)
+
 ## 4.6.0
 
 ### Features
