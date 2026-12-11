@@ -12,6 +12,12 @@
 
 - Android: Add `enableNdkAppHangTracking` and `ndkAppHangTimeoutIntervalMillis` options to enable NDK app hang tracking ([#1485](https://github.com/getsentry/sentry-capacitor/pull/1485))
 
+### Dependencies
+
+- Bump Android SDK from v8.64.0 to v8.68.0 ([#1173](https://github.com/getsentry/sentry-capacitor/pull/1173))
+  - [changelog](https://github.com/getsentry/sentry-java/blob/main/CHANGELOG.md#8680)
+  - [diff](https://github.com/getsentry/sentry-java/compare/8.64.0...8.68.0)
+
 ## 4.6.0
 
 ### Features
