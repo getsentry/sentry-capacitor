@@ -556,12 +556,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@ionic/prettier-config@npm:^1.0.0":
-  version: 1.0.1
-  resolution: "@ionic/prettier-config@npm:1.0.1"
+"@ionic/prettier-config@npm:^4.0.0":
+  version: 4.0.0
+  resolution: "@ionic/prettier-config@npm:4.0.0"
   peerDependencies:
-    prettier: ^2.0.0
-  checksum: 10c0/3e41632119ecc77917bf872ebfd43d3187f0bd4ae85e7ddac689775866ba88acc34c07bdbc58ebfecf6c25f5d663a8d48a4a2c95b592173a5f92be011aee2866
+    prettier: ^2.4.0 || ^3.0.0
+  checksum: 10c0/a6cb4a4e6dd680a6821f48a2916e13dcaed7ba5b2d43730bce80a292b263e69f726ff6c610626407e65b8c75767bf2b2181149fcd188478d1cc4c2e821571758
   languageName: node
   linkType: hard
 
@@ -1115,7 +1115,7 @@ __metadata:
     "@capacitor/android": "npm:^6.0.0 || ^7.0.0 || ^8.0.0"
     "@capacitor/core": "npm:^6.0.0  || ^7.0.0 || ^8.0.0"
     "@capacitor/ios": "npm:^6.0.0  || ^7.0.0 || ^8.0.0"
-    "@ionic/prettier-config": "npm:^1.0.0"
+    "@ionic/prettier-config": "npm:^4.0.0"
     "@sentry/browser": "npm:10.76.2"
     "@sentry/core": "npm:10.76.2"
     "@sentry/eslint-config-sdk": "npm:10.60.0"
