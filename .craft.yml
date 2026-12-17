@@ -10,4 +10,5 @@ targets:
   - name: registry
     sdks:
       npm:@sentry/capacitor:
+        metadata: sentry-registry.json
         includeNames: /none/

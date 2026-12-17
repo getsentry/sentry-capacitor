@@ -1,0 +1,39 @@
+{
+  "$schema": "https://raw.githubusercontent.com/getsentry/sentry-release-registry/master/schemas/sdk-metadata.schema.json",
+  "name": "Capacitor SDK",
+  "main_docs_url": "https://docs.sentry.io/platforms/javascript/guides/capacitor/",
+  "platforms": [
+    "capacitor",
+    "ionic"
+  ],
+  "includes": [
+    "sentry.cocoa",
+    "sentry.java.android",
+    "sentry.javascript.browser"
+  ],
+  "categories": [
+    "mobile"
+  ],
+  "features": {
+    "crons": {
+      "availability": null,
+      "available-with-version": null
+    },
+    "errors": {
+      "availability": "GA",
+      "available-with-version": "0.3.0"
+    },
+    "performance": {
+      "availability": "GA",
+      "available-with-version": "0.4.0"
+    },
+    "profiling": {
+      "availability": "beta",
+      "available-with-version": "0.12.3"
+    },
+    "session-replay": {
+      "availability": "GA",
+      "available-with-version": "0.12.3"
+    }
+  }
+}
