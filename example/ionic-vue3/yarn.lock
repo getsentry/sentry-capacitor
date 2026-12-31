@@ -2575,24 +2575,12 @@ __metadata:
 
 "@sentry/capacitor@file:.yalc/@sentry/capacitor::locator=ionic-vue3%40workspace%3A.":
   version: 4.4.0+995302bd
-  resolution: "@sentry/capacitor@file:.yalc/@sentry/capacitor#.yalc/@sentry/capacitor::hash=80c64f&locator=ionic-vue3%40workspace%3A."
+  resolution: "@sentry/capacitor@file:.yalc/@sentry/capacitor#.yalc/@sentry/capacitor::hash=cfa400&locator=ionic-vue3%40workspace%3A."
   dependencies:
     "@sentry/browser": "npm:10.76.2"
     "@sentry/core": "npm:10.76.2"
     "@sentry/types": "npm:10.76.2"
-  peerDependencies:
-    "@capacitor/core": ">=6.0.0"
-    "@sentry/angular": 10.76.2
-    "@sentry/react": 10.76.2
-    "@sentry/vue": 10.76.2
-  peerDependenciesMeta:
-    "@sentry/angular":
-      optional: true
-    "@sentry/react":
-      optional: true
-    "@sentry/vue":
-      optional: true
-  checksum: 10c0/dbe0e34efcb41608c79080abb097534840977a2e080451dfbf86c2c289097718f6a1b3ea47ff110b3c3290228cbe922c58344894b5c1b04553035dc251f15f29
+  checksum: 10c0/893a36d842cefd9840032354c774047a436c6be248e577171565cc80768ed180a8b6bee28392239a5665a2dec657b554f177ef5178475c872d7746d3ff5aaa6e
   languageName: node
   linkType: hard
 
@@ -8687,8 +8675,8 @@ __metadata:
   linkType: hard
 
 "ws@npm:^7.2.0":
-  version: 7.5.13
-  resolution: "ws@npm:7.5.13"
+  version: 7.5.16
+  resolution: "ws@npm:7.5.16"
   peerDependencies:
     bufferutil: ^4.0.1
     utf-8-validate: ^5.0.2
@@ -8697,7 +8685,7 @@ __metadata:
       optional: true
     utf-8-validate:
       optional: true
-  checksum: 10c0/e223726bbda5768ed58ec9252d04eda7018ef380ea122bb94e595a4d7a02b5baeb423933936576fddb8fa51b642375f7ae814bf0f6f5d9a3ce290566578a8c5a
+  checksum: 10c0/936bdd04ea814bbcb45566fc97c344dce3bbad66c95737090b859a1880aafe2461e2372c03bd707dc6fe7cba74874c65b600778bc230e29f2217b04241cd7e5e
   languageName: node
   linkType: hard
 
